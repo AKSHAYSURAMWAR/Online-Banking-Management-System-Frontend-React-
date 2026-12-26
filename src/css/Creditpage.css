@@ -1,0 +1,159 @@
+
+/* Credit Page */
+
+.credit-page {
+    width: 100%;
+}
+
+/* Page Heading */
+
+.credit-page-heading {
+    margin-bottom: 25px;
+}
+
+.credit-page-heading h2 {
+    color: #222;
+    margin-bottom: 5px;
+}
+
+.credit-page-heading p {
+    color: #777;
+    margin: 0;
+}
+
+
+/* Account Details Card */
+
+.credit-account-card {
+    background: linear-gradient(120deg, #173f70, #2877b9);
+    color: white;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 750px;
+    margin-bottom: 30px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.credit-account-card h4 {
+    margin: 0 0 25px;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.credit-account-info {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.credit-account-info label {
+    display: block;
+    color: #cbdced;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.credit-account-info h3 {
+    margin: 0;
+    font-size: 17px;
+    overflow-wrap: anywhere;
+}
+
+
+/* Credit Form Card */
+
+.credit-form-card {
+    max-width: 750px;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.credit-form-card h3 {
+    color: #173f70;
+    margin: 0 0 8px;
+}
+
+.credit-form-card > p {
+    color: #777;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+
+/* Form Fields */
+
+.credit-form-group {
+    margin-bottom: 22px;
+}
+
+.credit-form-group label {
+    display: block;
+    color: #333;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 9px;
+}
+
+.credit-form-group input,
+.credit-form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d5dce4;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+    font-family: inherit;
+    box-sizing: border-box;
+}
+
+.credit-form-group input:focus,
+.credit-form-group textarea:focus {
+    border-color: #2877b9;
+    box-shadow: 0 0 5px rgba(40,119,185,0.15);
+}
+
+.credit-form-group textarea {
+    resize: vertical;
+}
+
+
+/* Submit Button */
+
+.credit-submit-btn {
+    width: 100%;
+    padding: 13px;
+    background: #173f70;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.credit-submit-btn:hover {
+    background: #2877b9;
+}
+
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    .credit-account-info {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .credit-account-card {
+        padding: 20px;
+    }
+
+    .credit-form-card {
+        padding: 20px;
+    }
+
+}

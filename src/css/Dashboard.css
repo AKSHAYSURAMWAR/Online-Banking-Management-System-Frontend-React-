@@ -1,0 +1,59 @@
+
+.dashboard-container {
+    min-height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f4f6f9;
+}
+
+.dashboard-card {
+    width: 500px;
+    max-width: 90%;
+    padding: 35px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.dashboard-card h2 {
+    color: #222;
+}
+
+.dashboard-card h3 {
+    color: #555;
+}
+
+.dashboard-card input {
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.dashboard-card button {
+    width: 100%;
+    padding: 12px;
+    background: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.dashboard-card button:hover {
+    background: #0056b3;
+}
+
+.create-account {
+    margin-top: 25px;
+}
+
+.create-account Link {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}

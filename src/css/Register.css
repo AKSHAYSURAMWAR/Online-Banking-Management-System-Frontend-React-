@@ -1,0 +1,194 @@
+/* 
+.register-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f1f3f6;
+    padding: 30px 15px;
+}
+
+.register-card {
+    width: 100%;
+    max-width: 850px;
+    padding: 35px;
+
+    background-color: white;
+
+    border: 1px solid #ddd;
+    border-radius: 15px;
+
+    box-shadow: 0px 5px 25px rgba(0, 0, 0, 0.20);
+}
+
+.register-card h2 {
+    color: #0d6efd;
+    font-weight: 600;
+}
+
+.register-card .form-control,
+.register-card .form-select {
+    height: 42px;
+}
+
+.register-card .form-label {
+    font-weight: 500;
+    color: #333;
+}
+
+.register-card button {
+    height: 45px;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+@media (max-width: 767px) {
+    .register-card {
+        padding: 20px;
+    }
+} */
+
+
+
+
+/* Register Container */
+
+.register-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f4f6f9;
+    padding: 30px 15px;
+    box-sizing: border-box;
+}
+
+
+/* Register Card */
+
+.register-card {
+    width: 100%;
+    max-width: 850px;
+    padding: 35px;
+    background-color: white;
+
+    border: 1px solid #ddd;
+    border-radius: 15px;
+
+    box-shadow: 0px 5px 25px rgba(0, 0, 0, 0.10);
+}
+
+
+/* Heading */
+
+.register-card h2 {
+    color: #142d4e;
+    font-weight: 600;
+    margin-bottom: 25px;
+}
+
+.register-card p {
+    color: #777;
+}
+
+
+/* Labels */
+
+.register-card .form-label {
+    font-weight: 500;
+    color: #333;
+}
+
+
+/* Input and Select Fields */
+
+.register-card .form-control,
+.register-card .form-select {
+    height: 42px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.register-card .form-control:focus,
+.register-card .form-select:focus {
+    border-color: #2877b9;
+    box-shadow: 0 0 0 3px rgba(40, 119, 185, 0.12);
+}
+
+
+/* Register Button */
+
+.register-card button {
+    height: 45px;
+    width: 100%;
+    background-color: #173f70;
+    color: white;
+
+    border: none;
+    border-radius: 6px;
+
+    font-weight: 600;
+    font-size: 16px;
+
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.register-card button:hover {
+    background-color: #2877b9;
+}
+
+
+/* Links */
+
+.register-card a {
+    color: #173f70;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.register-card a:hover {
+    color: #2877b9;
+    text-decoration: underline;
+}
+
+
+/* Responsive */
+
+@media (max-width: 767px) {
+
+    .register-card {
+        padding: 20px;
+    }
+
+}
+
+
+
+.error-message {
+    display: block;
+    color: #dc3545;
+    font-size: 12px;
+    font-weight: 500;
+    margin-top: 5px;
+    margin-left: 2px;
+}
+
+.error-message i {
+    margin-right: 5px;
+}
+
+.form-control.is-invalid,
+.form-select.is-invalid {
+    border: 1px solid #dc3545;
+    background-image: none;
+    box-shadow: none;
+}
+
+.form-control.is-invalid:focus,
+.form-select.is-invalid:focus {
+    border-color: #dc3545;
+    box-shadow: 0 0 0 0.15rem rgba(220, 53, 69, 0.15);
+}
+
